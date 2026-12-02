@@ -1,0 +1,498 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Anniversary, Love!</title>
+
+  
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Itim&family=Cormorant+Garamond:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="anniversary-screen">
+
+        <button class="sound-toggle" id="soundToggle">🔇</button>
+
+        <!-- FIRST SCREEN -->
+
+        <section class="intro" id="intro">
+
+            <h1>Happy Anniversary, Love!</h1>
+
+            <button class="envelope-button" id="openEnvelope">
+
+                <div class="envelope">
+
+                    <div class="envelope-back"></div>
+                    <div class="letter-peek"></div>
+                    <div class="envelope-front"></div>
+                    <div class="envelope-flap"></div>
+
+                    <div class="wax-seal">♡</div>
+
+                </div>
+
+            </button>
+
+            <p class="tap-hint">
+                tap the envelope for the surprise...
+            </p>
+
+        </section>
+
+
+        <!-- GIFTS SCREEN -->
+
+        <section class="gifts-screen" id="giftsScreen">
+
+            <h2>Gifts for you</h2>
+
+            <div class="gift-container">
+
+                <button class="gift-item" data-gift="message">
+
+                    <div class="gift-image">💌</div>
+                    <span>Message</span>
+
+                </button>
+
+                <button class="gift-item" data-gift="memories">
+
+                    <div class="gift-image">🧸</div>
+                    <span>Memories</span>
+
+                </button>
+
+                <button class="gift-item" data-gift="flowers">
+
+                    <div class="gift-image">💐</div>
+                    <span>Flowers</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- GIFT DETAILS -->
+
+        <div class="gift-overlay" id="giftOverlay">
+
+            <div class="gift-content">
+
+                <button class="close-gift" id="closeGift">×</button>
+
+                <h2 id="giftTitle">For you ♡</h2>
+
+                <div id="giftDescription"></div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BOTTOM CAPTION -->
+
+        <footer class="bottom-caption">
+
+            <p class="caption-title">
+                Jay Ann ❀ <span>
+            </p>
+
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- =================================
+         MESSAGE PAGE
+    ================================== -->
+
+    <section class="message-screen" id="messageScreen">
+
+        <button class="back-button" id="backToGifts">←</button>
+
+        <div class="message-scroll" id="messageScroll">
+
+            <div class="message-content">
+
+                <div class="floating-heart heart-one">♥</div>
+                <div class="floating-heart heart-two">♥</div>
+
+                <div class="balloon balloon-one">♡</div>
+                <div class="balloon balloon-two">♡</div>
+
+
+                <!-- POLAROID PHOTOS -->
+
+                <div class="photo-area">
+
+                    <div class="polaroid photo-one">
+                        <img src="image/photo1.jpg" alt="Our first memory">
+                    </div>
+
+                    <div class="polaroid photo-two">
+                        <img src="image/photo2.jpg" alt="Our favorite memory">
+                    </div>
+
+                </div>
+
+
+                <!-- ANNIVERSARY LETTER -->
+
+                <div class="letter-message">
+
+                    <h2 class="message-heading">
+                        Happy Anniversary, Mami! 🤍
+                    </h2>
+
+                    <p class="reveal-text">
+                        Today marks another beautiful chapter of our journey together,
+                        and I honestly can't put into words how grateful I am to have
+                        you in my life.
+                    </p>
+
+                    <p class="reveal-text">
+                        Through every smile, every laugh, every challenge, and every
+                        moment we've shared, you've become one of the most important
+                        parts of my world.
+                    </p>
+
+                    <p class="reveal-text">
+                        Thank you for choosing me every single day. Thank you for
+                        your patience, your understanding, and for loving me even
+                        during the days when things are not easy kay kabalo ko grabe
+                        ko ka gahi HAHAHAH.
+                    </p>
+
+                    <p class="reveal-text">
+                        I look forward to making more memories with you, laughing
+                        with you, growing with you, and experiencing more beautiful
+                        chapters of life together.
+                    </p>
+
+                    <p class="reveal-text">
+                        I may not be perfect, but I promise to keep learning,
+                        understanding, and choosing you. I hope we continue to
+                        grow together and keep God at the center of our relationship,
+                        salig lang pirme mami x'kaya nato ni gamay nalang maabot na nato
+                        layo pa pero layo nata.
+                    </p>
+
+                    <p class="reveal-text">
+                        Happy Anniversary, Mami! Thank you for being my
+                        happiness, my comfort, and my favorite person.
+                    </p>
+
+                    <h2 class="final-message reveal-text">
+                        I will always choose you. ♡
+                    </h2>
+
+                    <p class="signature reveal-text">
+                        Forever yours,
+                        <br>
+                        Dadi ♡
+                    </p>
+
+                    <div class="ending-heart">♥</div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <button class="auto-scroll-button" id="autoScrollButton">
+            ↓ Read with me
+        </button>
+
+    </section>
+
+
+
+    <!-- =================================
+         MEMORIES PAGE
+    ================================== -->
+
+    <section class="memories-screen" id="memoriesScreen">
+
+        <button class="back-button" id="backFromMemories">←</button>
+
+        <div class="memories-scroll" id="memoriesScroll">
+
+
+            <!-- FIRST PART: MEMORY LETTER -->
+
+            <section class="memory-intro">
+
+                <h2>Memories Made With You</h2>
+
+                <div class="memory-letter">
+
+                    <div class="memory-photo-strip">
+
+                        <img src="image/memory1.jpg" alt="Memory 1">
+                        <img src="image/memory2.jpg" alt="Memory 2">
+                        <img src="image/memory3.jpg" alt="Memory 3">
+                        <img src="image/memory4.jpg" alt="Memory 4">
+
+                    </div>
+
+                    <div class="memory-letter-text">
+
+                        <p>
+                            Every photo here tells a story—a moment filled
+                            with laughter, love, and memories that I'll always
+                            cherish. Looking back at these reminds me of how
+                            many beautiful moments we've shared together
+                            and how much joy you've brought into my life.
+                        </p>
+
+                        <p>
+                            From the simplest days to the most unforgettable
+                            adventures, every memory is special because it
+                            was spent with you. Thank you for being part of
+                            my journey and for creating countless moments
+                            that I will treasure forever.
+                        </p>
+
+                        <p>
+                            These photos are little pieces of our story,
+                            and I can't wait to make even more memories
+                            with you in the years to come. 🤍
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="memory-flower flower-left">✿</div>
+                <div class="memory-flower flower-right">✿</div>
+
+                <p class="scroll-indicator">
+                    Scroll down to see our journey ↓
+                </p>
+
+            </section>
+
+
+
+            <!-- SECOND PART: PHOTO JOURNEY -->
+
+            <section class="memory-journey">
+
+                <div class="journey-background"></div>
+                <div class="journey-overlay"></div>
+
+                <h2>Little Moments, Big Memories ♡</h2>
+
+                <div class="journey-photos">
+
+                    <svg class="memory-path"
+                         viewBox="0 0 800 500"
+                         preserveAspectRatio="none">
+
+                        <path
+                            d="M 100 170 C 220 50, 300 100, 350 250 S 480 420, 540 260 S 650 100, 720 180"
+                            fill="none"
+                            stroke="#fff5e8"
+                            stroke-width="2"
+                            stroke-dasharray="7 7"
+                            opacity=".9"
+                        />
+
+                    </svg>
+
+                    <img class="journey-photo journey-one"
+                         src="image/memory5.jpg" alt="Our memory 1">
+
+                    <img class="journey-photo journey-two"
+                         src="image/memory6.jpg" alt="Our memory 2">
+
+                    <img class="journey-photo journey-three"
+                         src="image/memory7.jpg" alt="Our memory 3">
+
+                    <img class="journey-photo journey-four"
+                         src="image/memory8.jpg" alt="Our memory 4">
+
+                    <img class="journey-photo journey-five"
+                         src="image/memory9.jpg" alt="Our memory 5">
+
+                    <img class="journey-photo journey-six"
+                         src="image/memory10.jpg" alt="Our memory 6">
+
+                </div>
+
+                <p class="journey-caption">
+                    Every picture, every laugh, every moment...
+                    I'm glad it was with you. ♡
+                </p>
+
+                <h3 class="journey-ending">
+                    And our story continues...
+                </h3>
+
+            </section>
+
+        </div>
+
+        <button class="memory-scroll-button" id="memoryScrollButton">
+            ↓ Our memories
+        </button>
+
+    </section>
+
+
+<!-- =================================
+     FLOWERS GIFT: THREE-PAGE EXPERIENCE
+================================== -->
+
+
+<section class="flower-screen" id="flowerScreen">
+
+    <button class="back-button" id="backFromFlowers">←</button>
+
+    <div class="flower-pages">
+
+        <!-- PAGE 1 -->
+        <div class="flower-page active" id="flowerPage1">
+
+            <div class="flower-checkered">
+
+                <div class="flower-paper">
+                    <h2>A Little Something for You ♡</h2>
+
+                    <p>
+                        If I could, I would hand these flowers to you
+                        in person and watch your beautiful smile light
+                        up the room. Since I can't always be there,
+                        please accept these virtual flowers as a small
+                        reminder of how much you mean to me.
+                    </p>
+
+                    <p>
+                        Each flower represents my love, appreciation,
+                        and gratitude for having you in my life.
+                        Thank you for bringing so much happiness,
+                        warmth, and color into my world. Just like
+                        flowers bloom and grow, my love for you
+                        continues to blossom with every passing day.
+                    </p>
+
+                    <p>
+                        These may only be virtual flowers, but the love
+                        behind them is real, endless, and all yours.
+                        🌷🤍
+                    </p>
+                </div>
+
+                <img class="flower-decoration"
+                     src="image/flowers.png"
+                     alt="Flowers">
+
+                <div class="flower-stars">✦ ✧ ✦</div>
+
+                <div class="vinyl-record" id="vinylRecord">
+                    ...
+                    <span></span>
+                </div>
+
+            </div>
+
+            <button class="flower-next" onclick="nextFlowerPage(2)">
+                Next ♡ →
+            </button>
+
+        </div>
+
+        <!-- PAGE 2 -->
+        <div class="flower-page" id="flowerPage2">
+
+            <h2 class="song-heading">Song for You ♡</h2>
+
+            <div class="song-layout">
+
+                <div class="song-decoration">☆</div>
+
+                <div class="song-video">
+                    <a href="https://youtu.be/haFZP92AqC8"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="youtube-song">
+
+                        <img src="https://img.youtube.com/vi/haFZP92AqC8/hqdefault.jpg"
+                             alt="Song for You">
+
+                        <div class="youtube-play">▶</div>
+                    </a>
+                </div>
+
+                <div class="song-photos">
+
+                    <img src="image/songphoto1.jpg"
+                         class="song-photo song-photo-one"
+                         alt="Our picture">
+
+                    <img src="image/songphoto2.jpg"
+                         class="song-photo song-photo-two"
+                         alt="Our picture">
+
+                </div>
+
+                <div class="song-flower">🌺</div>
+
+            </div>
+
+            <p class="song-caption">
+                A song that reminds me of you. ♡
+            </p>
+
+            <button class="flower-next" onclick="nextFlowerPage(3)">
+                Next ♡ →
+            </button>
+
+        </div>
+
+        <!-- PAGE 3 -->
+        <div class="flower-page final-flower-page" id="flowerPage3">
+
+            <div class="final-photo-background"></div>
+            <div class="final-photo-overlay"></div>
+
+            <div class="final-anniversary-text">
+                <p>TO MY FAVORITE PERSON</p>
+                <h1>HAPPY ANNIVERSARY</h1>
+                <span>Forever and always, Mami. ♡</span>
+            </div>
+
+            <button class="flower-next final-next"
+                    onclick="backToFlowerStart()">
+                ↻ Read Again
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- BACKGROUND MUSIC -->
+
+   <audio id="backgroundMusic" src="music.mp3" loop></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
